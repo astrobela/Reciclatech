@@ -57,7 +57,7 @@ h2 {
   right: 63%;
   font-size: 3.6rem;
   font-weight: bold;
-  text-shadow: 2px 2px 8px rgba(5, 44, 21, 0.6);
+  text-shadow: 2px 2px 8px rgba(6, 5, 44, 0.6);
 }
 
 .p1 {
@@ -112,7 +112,6 @@ h4 {
   -webkit-box-align: center;
       -ms-flex-align: center;
           align-items: center;
-  background-color: #657ed1;
 }
 
 .botaoprimario {
@@ -132,7 +131,7 @@ h4 {
       -ms-flex-pack: space-evenly;
           justify-content: space-evenly;
   background-color: #57863b;
-  width: 100%;
+  width: 99%;
   max-width: 20000px;
   height: 700%;
   border-radius: 10px;

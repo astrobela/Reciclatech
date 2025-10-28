@@ -59,7 +59,7 @@ $cor5: #344E41; // verde profundo
         right: 63%;      
         font-size: 3.6rem;
         font-weight: bold;
-        text-shadow: 2px 2px 8px rgba(5, 44, 21, 0.6); 
+        text-shadow: 2px 2px 8px rgba(6, 5, 44, 0.6); 
 
     }
       
@@ -91,7 +91,7 @@ $cor5: #344E41; // verde profundo
         color: #1e3526;
         font-size: 1.3rem;
         width: 80%;
-
+       
     }
 
 
@@ -111,7 +111,6 @@ $cor5: #344E41; // verde profundo
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #657ed1;
 
 }
 
@@ -129,7 +128,7 @@ $cor5: #344E41; // verde profundo
     display: flex;
     justify-content: space-evenly;
     background-color: #57863b;
-    width: 100%;        // aumenta a largura da caixa
+    width: 99%;        // aumenta a largura da caixa
     max-width: 20000px; // limita para não estourar a tela
     height: 700%;     // define a altura
     border-radius: 10px;
