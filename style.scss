@@ -1,3 +1,10 @@
+/* ====== VARIÁVEIS DE CORES ====== */
+$cor1: #DAD7CD; // bege claro
+$cor2: #A3B18A; // verde claro
+$cor3: #588157; // verde médio
+$cor4: #3A5A40; // verde escuro
+$cor5: #344E41; // verde profundo
+
 *{
     margin: 0;
     padding: 0;
@@ -55,19 +62,32 @@
         text-shadow: 2px 2px 8px rgba(5, 44, 21, 0.6); 
 
     }
-    h3 {
+      
+.p1 {
         color: #1e3526;
         font-size: 1.3rem;
 
     }
 
-    h4 {
+    h3 {
         margin-top: 5%;
         color: #08441e;
         font-size: 2.5rem;
     }
 
-    h5 {
+    h4 {
+        color:#0f7032;
+        position: absolute;
+        top: 10%;        
+        right: 63%;      
+        font-size: 1rem;
+        font-weight: bold;
+        text-shadow: 2px 2px 8px rgba(5, 44, 21, 0.6); 
+    }
+    
+    
+
+.p2 {
         color: #1e3526;
         font-size: 1.3rem;
         width: 80%;
@@ -91,6 +111,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background-color: #657ed1;
 
 }
 
@@ -102,92 +123,238 @@
     color: rgb(7, 68, 2);
 }
 
-   body {
-       border: #0f7032;
-       border-radius: 10%;
-
-   }
-
-.simbrecl
-
 
 .box-principal{
-    border: solid rgb(35, 114, 15);
+    border: solid rgb(43, 90, 32);
     display: flex;
     justify-content: space-evenly;
-    background-color: rgb(62, 165, 53);
+    background-color: #57863b;
+    width: 100%;        // aumenta a largura da caixa
+    max-width: 20000px; // limita para não estourar a tela
+    height: 700%;     // define a altura
+    border-radius: 10px;
+    margin: 0 auto;    // centraliza horizontalmente
 }
 
+
+
+/* ===== SÍMBOLO ===== */
 .simbrecl {
-  position: absolute;  /* permite posicionar livremente */
-  bottom: -40%;        /* distância da parte de baixo da tela */
-  right: 45%;         /* distância da borda direita */
-  width: 200px;        /* tamanho da imagem */
-}
-
-/* Container que segura as duas caixas */
-.caixa-lista {
-  display: flex;
-
-  margin: 10%;
-  width: 90%;
-}
-
-/* Cada caixa individual */
-.caixa-lista,
-.caixa-segunda-lista {
-  flex: 10%; /* faz as duas crescerem igualmente */
-  border: 6px solid #194d19;
-  border-radius: 10px;
-  padding: 30px;
-  background-color: #b6e2b9;
-  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.15);
-  min-height: 70%; /* altura retangular */
-  max-width: 30%; /* largura confortável */
-
-}
-
-/* Cores específicas de cada uma */
-.caixa-lista {
-  background-color: rgb(26, 165, 61);
-}
-
-.caixa-segunda-lista {
-  background-color: #41f076;
-}
-
-/* Estilo dos textos e listas */
-.caixa-lista ol,
-.caixa-segunda-lista ol {
-  list-style-type: decimal;
-  color: #153f24;
-  font-size: 1.2rem;
-  padding-left: 30px;
-}
-
-.caixa-lista ul,
-.caixa-segunda-lista ul {
-  list-style-type: disc;
-  margin-left: 40px;
-  color: #094e12;
-  font-size: 1.1rem;
-  margin-top: 5px;
-}
-
-.caixa-segunda-lista {
   position: absolute;
-  top: 115%; /* ajusta conforme a altura da seção anterior */
-  right: 10%; /* encosta no canto direito */
-  background-color: #5cdb2a;
-  border: 6px solid #194d19;
-  border-radius: 10px;
-  padding: 30px;
-  width: 70%;
-  min-height: 20%;
-  box-shadow: 4px 4px 10px rgba(175, 80, 80, 0.15);
+  bottom: -40%;
+  right: 775px;
+  width: 200px;
+}
 
+/* ===== FUNDO ===== */
+.fundo {
+  background-color: $cor2;
+  border-color: $cor5;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
+}
+
+/* ===== SEÇÕES ===== */
+section {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+/* ===== INSTRUÇÕES ===== */
+.instrucoes {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 25%;
+  margin-top: 50px;
+}
+
+.caixa-lista {
+  position: relative;
+  width: 450px;
+  background-color: $cor3;
+  padding: 100px 200px;
+  border-radius: 10px;
+  box-shadow: 4px 6px rgba(0,0,0,0.15);
+  color: $cor1;
+}
+
+.segunda-caixa-lista {
+  position: relative;
+  width: 450px;
+  background-color: $cor3;
+  padding: 100px 200px;
+  border-radius: 10px;
+  box-shadow: 4px 6px rgba(0,0,0,0.15);
+}
+
+ol {
+  list-style: none;
+  padding: 1%;
+  margin: 20%;
 }
 
 li {
-  margin-bottom: 15px;
+  z-index: 2;
+  background-color: $cor5;
+  margin-bottom: 20px;
+  padding: 15px 90px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.2s;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  ul {
+    position: absolute;
+    top: 30;
+    left: 1;
+    z-index: 10;
+    background-color: $cor2;
+    padding: 20px 30px;
+    border-radius: 5px;
+    display: none;
+    width: 60%;
+  }
+
+  &:hover ul {
+    display: block;
+  }
+}
+
+/* ===== PRODUTOS ===== */
+.produtos {
+  text-align: center;
+  margin-top: 100px;
+  background-color: $cor5;
+  padding: 60px 20px;
+  border-radius: 10px;
+
+  .titulo-produtos {
+    font-size: 2.4rem;
+    color: $cor1;
+    margin-bottom: 10px;
+  }
+
+  .subtitulo-produtos {
+    font-size: 1.2rem;
+    color: $cor2;
+    margin-bottom: 40px;
+  }
+
+  .cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  .card {
+    background: $cor1;
+    border: 2px solid $cor3;
+    border-radius: 10px;
+    width: 280px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s, border-color 0.3s;
+
+    &:hover {
+      transform: translateY(-8px);
+      border-color: $cor4;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    h3 {
+      font-size: 1.4rem;
+      color: $cor4;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: $cor5;
+      font-size: 1rem;
+      margin-bottom: 15px;
+    }
+    
+
+    button {
+      background-color: $cor3;
+      color: $cor1;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: background 0.3s;
+
+      &:hover {
+        background-color: $cor4;
+      }
+    }
+  }
+}
+
+/* ===== DEPOIMENTOS ===== */
+.cards-depoimentos {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.depoimento {
+  background: $cor1;
+  border: 1px solid $cor2;
+  border-radius: 10px;
+  padding: 20px;
+  width: 260px;
+  text-align: left;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+
+  .estrelas {
+    width: 90px;
+    margin-bottom: 10px;
+  }
+
+  .texto {
+    font-size: 0.95rem;
+    color: $cor5;
+    margin-bottom: 15px;
+  }
+
+  .perfil {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    .foto-perfil {
+      width: 40px;
+      border-radius: 50%;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    p {
+      margin: 0;
+      font-size: 0.8rem;
+      color: $cor3;
+    }
+  }
 }
